@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Наша свадьба</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdf6f0;
+    text-align: center;
+    padding: 20px;
+}
+h1 { font-size: 36px; }
+.section { margin: 40px 0; }
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: auto;
+}
+input, select, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+button {
+    background: #d4a373;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<h1>Анна & Иван</h1>
+<p>Мы приглашаем вас на нашу свадьбу</p>
+
+<div class="section">
+<h2>15 августа 2026</h2>
+<p>г. Москва, Ресторан "Лето"</p>
+</div>
+
+<div class="section">
+<h2>Подтвердите присутствие</h2>
+
+<form action="https://formspree.io/f/ТВОЙ_КОД" method="POST">
+<input type="text" name="name" placeholder="Ваше имя" required>
+
+<label>Вы придёте?</label>
+<select name="attendance">
+<option value="Да">Да, с радостью!</option>
+<option value="Нет">К сожалению, нет</option>
+</select>
+
+<textarea name="comment" placeholder="Комментарий"></textarea>
+
+<button type="submit">Отправить</button>
+</form>
+
+</div>
+
+</body>
+</html>
